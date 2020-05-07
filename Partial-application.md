@@ -30,7 +30,7 @@ Now the question is, how do we actually call the function returned by add?
 
 ## The pipe node
 
-Lunarbox ofers a node called `pipe`. This node simply takes a function and an agument and calls the respective function with the given argument.
+Lunarbox offers a node called `pipe`. This node simply takes a function and an agument and calls the respective function with the given argument.
 
 For example here's an example calling the returned function from add to add the numbers 2 and 3:
 
