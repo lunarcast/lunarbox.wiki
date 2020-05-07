@@ -10,11 +10,12 @@ The panel has multiple tabs. To open a particular tab click on it's icon (Note: 
 This is by far the most simple tab in lunarbox at the moment. At the moment non-adnim users can only set the name of the project. 
 
 ## The `add node` tab
-This tab is used to do anything related to nodes. The most important element here is the node list. For every node you have an `add` and an `edit` icon. 
+This tab is used to do anything related to nodes. The most important element here is the node list. For every node you can see any combination of the following icons:
   - The `add` icon adds the node to the current function 
   - The `edit` node opens the content of that node in the editor
+  - The `delte` node deletes the function 
 
-> Some icons are disabled because that action cannot be performed for that particular node (eg: editing a native node, adding a node in it's definition etc)
+> The nodes also show the type definition next to them
 
 On top of the node list there's a search bar. You can use this search for specific nodes.
 - You can focus on the search bar at any point by pressing `s`
