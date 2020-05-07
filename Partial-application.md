@@ -38,7 +38,7 @@ For example here's an example calling the returned function from add to add the 
 
 ## What is this useful for
 
-Most of the time this is useful when creating a helper function which just calls another function with some of the arguments being constant. For example this is how you can use a 0-inputs add function in conjunction with the flip node (which flips the order of the first arguments of a function) to create a function which takes a number and returns its half:
+Most of the time this is useful when creating a helper function which just calls another function with some of the arguments being constant. For example this is how you can use a 0-inputs divide node function in conjunction with the flip node (which flips the order of the first arguments of a function) to create a function which takes a number and returns its half:
 
 ![half](https://cdn.discordapp.com/attachments/672889285438865453/707953033694281738/add-2-3.png)
 
